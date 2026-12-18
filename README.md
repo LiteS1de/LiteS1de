@@ -6,7 +6,7 @@
 
 ### About
 
-Python / TypeScript developer from Moscow. I build backends, Telegram bots and servers, automate work with AI agents (Claude Code, MCP, n8n), and mod games in my spare time. Third-year student at RTU MIREA, Institute of Cybersecurity and Digital Technologies. I also make music.
+Python / TypeScript developer from Moscow. I work on DevOps and automation: servers, backends, Telegram bots, AI agents (Claude Code, MCP, n8n) and tools for construction engineers. I mod games in my spare time. Third-year student at RTU MIREA, Institute of Cybersecurity and Digital Technologies. I also make music.
 
 ### Projects
 
@@ -14,7 +14,9 @@ Python / TypeScript developer from Moscow. I build backends, Telegram bots and s
 |---|---|---|
 | **[Egging On Co-op](https://github.com/LiteS1de/egging-on-coop)** | Co-op mod for a single-player game: up to 4 players in one world, Steam invites, emotes, pings and Twitch viewer effects | C#, Unity, BepInEx, Harmony |
 | **Departament VPN** | Subscription service I co-founded: Telegram bot, Mini App, website and backend API, 9 servers in 8 countries, ~330 subscribers | TypeScript, Node.js, PostgreSQL, Prisma, React, Docker |
-| **Drawing quantity checker** | Counts concrete, rebar, cables and equipment straight from DWG and PDF drawings and checks them against the designer's bill of quantities. It found real mistakes, including ~7 t of missing rebar | Python, ezdxf, PyMuPDF, C# AutoCAD plugin, Claude API |
+| **Drawing quantity checker** | Counts concrete, rebar, cables and equipment straight from DWG and PDF drawings and checks them against the designer's bill of quantities. Used mostly on metro construction projects, where it found real mistakes | Python, ezdxf, PyMuPDF, Claude API |
+| **AutoCAD and Revit plugins** | AutoCAD: reads text, tables, lines and hatches from a drawing and returns JSON for engineers and AI agents. Revit (first version): builds a 3D model, checks clashes and exports IFC4 | C#, .NET, AutoCAD API, Revit API, Python |
+| **Office IT automation** | Workstation inventory and performance data collected through Group Policy, server upgrade, remote access and recovery after outages for an engineering company, in a team of 2 | PowerShell, Active Directory, Windows Server, VMware ESXi, Tailscale |
 | **huEVO** | A social network in the spirit of old VK, built by a team of 7. My part is infrastructure and CI/CD +multi-page design | Docker Compose, PostgreSQL, Nginx, GitHub Actions, Prometheus |
 | **Trading bot research** | A replay simulator (~1% off live trading) and a backtest system for a spot DCA bot, with 24/7 market data collection | TypeScript, Python, pandas, scikit-learn |
 | **n8n + AI automation** | A Telegram assistant that sorts messages into Notion, Calendar and Sheets, and a freelance order finder scored by an LLM | n8n, Python, PostgreSQL, LLM APIs |
@@ -53,7 +55,7 @@ Python / TypeScript developer from Moscow. I build backends, Telegram bots and s
 ### Activity
 
 <p align="center">
-  <img src="profile/languages.svg" alt="Top languages" height="165">
+  <img src="profile/languages.svg" alt="Top languages, private repositories included" height="165">
 </p>
 
 <picture>
@@ -65,9 +67,9 @@ Python / TypeScript developer from Moscow. I build backends, Telegram bots and s
 <details>
 <summary><b>По-русски</b></summary>
 
-Python / TypeScript-разработчик из Москвы. Делаю backend, Telegram-ботов и серверы, автоматизирую работу с помощью AI-агентов (Claude Code, MCP, n8n), в свободное время делаю моды для игр. Учусь на 3 курсе РТУ МИРЭА, Институт кибербезопасности и цифровых технологий.
+Python / TypeScript-разработчик из Москвы. Занимаюсь DevOps и автоматизацией: серверы, backend, Telegram-боты, AI-агенты (Claude Code, MCP, n8n) и инструменты для инженеров-строителей. В свободное время делаю моды для игр. Учусь на 3 курсе РТУ МИРЭА, Институт кибербезопасности и цифровых технологий.
 
-Проекты: кооп-мод [Egging On Co-op](https://github.com/LiteS1de/egging-on-coop), VPN-сервис по подписке Departament VPN (сооснователь), программа проверки объёмов работ по чертежам DWG и PDF, инфраструктура соцсети huEVO, исследование торгового бота и автоматизация на n8n.
+Проекты: кооп-мод [Egging On Co-op](https://github.com/LiteS1de/egging-on-coop), VPN-сервис по подписке Departament VPN (сооснователь), программа проверки объёмов работ по чертежам DWG и PDF (в основном объекты метро), плагины для AutoCAD и Revit, автоматизация ИТ-инфраструктуры инженерной компании, инфраструктура соцсети huEVO, исследование торгового бота и автоматизация на n8n.
 
 </details>
 

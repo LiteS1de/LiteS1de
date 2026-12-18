@@ -14,17 +14,20 @@ permissions:
 jobs:
   cards:
     runs-on: ubuntu-latest
+    env:
+      PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
     steps:
       - uses: actions/checkout@v4
 
-      # GITHUB_TOKEN sees public repos only, so private projects never show up in the card.
+      # Private repos need a PROFILE_TOKEN secret (read-only token); without it the last card stays as is.
       - name: Top languages
+        if: env.PROFILE_TOKEN != ''
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
           options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&hide=powershell,batchfile,html&hide_border=true&bg_color=1f1f24&title_color=ff6b6b&text_color=e6e6e6&custom_title=Languages
           path: profile/languages.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.PROFILE_TOKEN }}
 
       - name: Commit cards
         run: |
